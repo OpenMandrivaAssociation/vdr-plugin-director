@@ -4,7 +4,7 @@
 Summary:	VDR plugin: plugin to use the premiere multifeed option
 Name:		vdr-plugin-%plugin
 Version:	0.2.8
-Release:	20
+Release:	21
 Group:		Video
 License:	GPL
 URL:		https://www.wontorra.net/staticpages/index.php?page=director
@@ -20,8 +20,8 @@ channels (Direkt, Sport Portal).
 
 %prep
 %setup -q -n %plugin-%{version}
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 chmod -x HISTORY COPYING README
 %vdr_plugin_prep
 
